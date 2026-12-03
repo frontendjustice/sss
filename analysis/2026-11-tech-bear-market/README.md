@@ -42,6 +42,8 @@ triggered on 12 Nov: exit on a rebound, by 11 Dec at the latest.
 
 ## Standing investor preferences
 - Low risk tolerance, ~6-month horizon, shares only (no options/leverage), no crypto-linked names.
-- **Every set of stock recommendations must also cover industries that grow alongside AI**, starting with
+- **Every set of stock recommendations must also cover industries that grow alongside AI** - the whole
+  value chain, not just chips: power generation (gas turbines, nuclear), grid and electrical equipment,
+  data-center cooling, grid construction, chipmaking equipment, networking/optics, materials, and
   **cybersecurity** (AI raises the volume and sophistication of attacks). Added 3 Dec 2026.
 - Holds AMD (cost $400) and Nebius (cost $200); runs the staged $1,000 AI basket in this folder.
