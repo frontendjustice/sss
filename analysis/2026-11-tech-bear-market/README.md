@@ -46,4 +46,6 @@ triggered on 12 Nov: exit on a rebound, by 11 Dec at the latest.
   value chain, not just chips: power generation (gas turbines, nuclear), grid and electrical equipment,
   data-center cooling, grid construction, chipmaking equipment, networking/optics, materials, and
   **cybersecurity** (AI raises the volume and sophistication of attacks). Added 3 Dec 2026.
+- Also cover **industries that fix AI's side effects**: fraud/deepfake identity (payment networks),
+  data-center water, e-waste/GPU decommissioning, AI reliability/observability, grid storage, insurance.
 - Holds AMD (cost $400) and Nebius (cost $200); runs the staged $1,000 AI basket in this folder.
